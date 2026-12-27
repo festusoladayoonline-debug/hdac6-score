@@ -1,0 +1,5 @@
+,PR_AUC_mean,PR_AUC_sd,ROC_AUC_mean,ROC_AUC_sd,pct_test_with_NN_ge_0.85
+scaffold-disjoint (as in manuscript),0.832,0.044,0.871,0.01,8.936
+similarity-clustered (Tanimoto >= 0.7),0.865,0.027,0.88,0.017,2.035
+similarity-clustered (Tanimoto >= 0.6),0.826,0.017,0.855,0.015,1.204
+random,0.895,0.01,0.91,0.009,

@@ -1,0 +1,8 @@
+zbg,n,share,selective_fraction,mean_SI
+hydroxamic_acid,2617,0.703,0.46,0.887
+other_or_none,792,0.213,0.573,0.66
+free_thiol,149,0.04,0.168,-0.078
+trifluoromethylketone,55,0.015,0.273,0.721
+ortho_aminoanilide,48,0.013,0.021,-0.644
+cyclic_disulfide,35,0.009,0.0,-1.517
+carboxylic_acid,29,0.008,0.172,-0.434

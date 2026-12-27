@@ -1,0 +1,3 @@
+receptor,PDB_entry,co-crystallised_ligand_defining_grid_centre,grid_centre_x_A,grid_centre_y_A,grid_centre_z_A,cubic_box_edge_A,software
+HDAC1,5ICN,histone H4-derived peptide inhibitor,-42.107,17.487,-5.534,24,"Glide XP (Schrödinger Suite 12.8), Maestro Receptor Grid Generation"
+HDAC6,5EDU,trichostatin A,17.733,-44.838,102.438,24,"Glide XP (Schrödinger Suite 12.8), Maestro Receptor Grid Generation"

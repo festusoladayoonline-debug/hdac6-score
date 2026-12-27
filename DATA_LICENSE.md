@@ -1,0 +1,2 @@
+# Data licences and attribution
+ChEMBL bioactivity data (targets CHEMBL1865/HDAC6 and CHEMBL325/HDAC1, ChEMBL release 37, retrieved 8 December 2026) are provided by EMBL-EBI under Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0). Attribute ChEMBL (https://www.ebi.ac.uk/chembl/) and cite the ChEMBL database paper; share-alike applies to redistributed/adapted data. Curated tables, predictions and figures derived from ChEMBL data are offered under CC BY-SA 3.0 with attribution. Source code is MIT (see LICENSE). Structures: RCSB PDB 5EDU and 5ICN.

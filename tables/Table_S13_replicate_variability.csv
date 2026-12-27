@@ -1,0 +1,14 @@
+metric,HDAC6,HDAC1
+Raw IC50 records,9749,11792
+Non-exact relation removed (% of raw),12.1,13.7
+"Assay type B (biochemical), %",99.99,99.3
+Publication year range,2003-2025,2001-2025
+Publication year median,2019,2019
+Compounds with >=2 exact records,846,809
+... as % of compounds with exact records,13.3,10.1
+Replicate pIC50 SD: median,0.023,0.007
+Replicate pIC50 SD: mean,0.312,0.261
+Replicate pIC50 SD: 90th percentile,0.82,0.895
+% replicated compounds with SD > 1.0,5.7,8.2
+% replicated compounds with SD > 0.5,30.4,18.5
+Compounds flagged high variance (SD>1.0) in curation,48,66

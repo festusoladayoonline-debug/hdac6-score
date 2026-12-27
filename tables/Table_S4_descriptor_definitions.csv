@@ -1,0 +1,55 @@
+feature,definition,status,VIF_(retained 2D set)
+HeavyAtomCount,Non-hydrogen atoms,dropped (|r| > 0.95),
+MolarRefractivity,Wildman-Crippen molar refractivity,dropped (|r| > 0.95),
+NumSaturatedRings,Saturated rings,dropped (|r| > 0.95),
+Chi0,Hall-Kier connectivity chi0,dropped (|r| > 0.95),
+Chi1,Hall-Kier connectivity chi1,dropped (|r| > 0.95),
+Kappa1,Hall-Kier kappa1 shape index,dropped (|r| > 0.95),
+Kappa2,Hall-Kier kappa2 shape index,dropped (|r| > 0.95),
+Kappa3,Hall-Kier kappa3 shape index,dropped (|r| > 0.95),
+NumValenceElectrons,Valence electrons,dropped (|r| > 0.95),
+LabuteASA,Labute approximate surface area,dropped (|r| > 0.95),
+NumSaturatedHeterocycles,Saturated heterocycles,dropped (|r| > 0.95),
+NHOHCount,Number of N-H and O-H groups,dropped (|r| > 0.95),
+NOCount,Number of N and O atoms,dropped (|r| > 0.95),
+MolWt,Average molecular weight (RDKit Descriptors.MolWt),retained,76.94
+LogP,Wildman-Crippen logP,retained,5.33
+TPSA,Topological polar surface area,retained,34.78
+NumHDonors,Hydrogen-bond donors (Lipinski),retained,9.85
+NumHAcceptors,Hydrogen-bond acceptors (Lipinski),retained,18.82
+NumRotatableBonds,Rotatable bonds,retained,6.53
+NumAromaticRings,Aromatic rings,retained,inf
+NumAliphaticRings,Aliphatic rings,retained,inf
+FractionCSP3,Fraction of sp3 carbons,retained,5.14
+RingCount,Ring count,retained,inf
+NumHeteroatoms,"Non-carbon, non-hydrogen atoms",retained,57.73
+BalabanJ,Balaban J index,retained,3.36
+BertzCT,Bertz complexity index,retained,60.59
+HallKierAlpha,Hall-Kier alpha,retained,14.55
+MaxPartialCharge,Maximum Gasteiger partial charge,retained,4.27
+MinPartialCharge,Minimum Gasteiger partial charge,retained,9.08
+MaxAbsPartialCharge,Maximum absolute Gasteiger partial charge,retained,10.7
+EState_VSA1,EState VSA bin 1,retained,8.47
+EState_VSA2,EState VSA bin 2,retained,2.95
+PEOE_VSA1,PEOE VSA bin 1,retained,9.95
+PEOE_VSA2,PEOE VSA bin 2,retained,7.17
+SlogP_VSA1,SlogP VSA bin 1,retained,4.5
+SMR_VSA1,SMR VSA bin 1,retained,19.76
+VSA_EState1,VSA EState bin 1,retained,37.84
+QED,Quantitative estimate of drug-likeness,retained,4.57
+NumAromaticHeterocycles,Aromatic heterocycles,retained,7.67
+NumSpiroAtoms,Spiro atoms,retained,1.17
+NumBridgeheadAtoms,Bridgehead atoms,retained,1.5
+NumAmideBonds,Amide bonds,retained,7.83
+FpDensityMorgan1,"Morgan fingerprint density, radius 1",retained,39.55
+FpDensityMorgan2,"Morgan fingerprint density, radius 2",retained,129.43
+FpDensityMorgan3,"Morgan fingerprint density, radius 3",retained,43.14
+zbg_hydroxamic_acid,ZBG class indicator: hydroxamic acid [CX3](=O)[NX3H1][OX2H1],added feature,
+zbg_ortho_aminoanilide,ZBG indicator: ortho-aminoanilide (benzamide-type),added feature,
+zbg_cyclic_disulfide,ZBG indicator: cyclic disulfide,added feature,
+zbg_free_thiol,ZBG indicator: free thiol,added feature,
+zbg_carboxylic_acid,ZBG indicator: carboxylic acid,added feature,
+zbg_trifluoromethylketone,ZBG indicator: trifluoromethylketone,added feature,
+zbg_other_or_none,ZBG indicator: other / none,added feature,
+cap_group_reach,Longest topological path from ZBG atoms to an aromatic ring atom,added feature,
+n_aromatic_rings,Aromatic ring count used with cap_group_reach,added feature,

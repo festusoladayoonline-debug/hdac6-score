@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "HDAC6-over-HDAC1 Selectivity Prediction and Repurposing: supplementary code, data, figures and tables"
+authors:
+  - family-names: Okunlola
+    given-names: Felix O.
+  - family-names: Ogungbemiro
+    given-names: Festus O.
+  - family-names: Labulo
+    given-names: Ayomide H.
+  - family-names: Anebi
+    given-names: Jane O.
+  - family-names: Adeoye-Isijola
+    given-names: Morenike O.
+  - family-names: Olajide
+    given-names: Peace A.
+  - family-names: Tsegba
+    given-names: Torkuma S.
+version: 1.0.0
+date-released: 2026-12-27
+license: MIT

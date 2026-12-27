@@ -1,0 +1,12 @@
+quantity,value
+"Pairs with folded-Morgan Tanimoto >= 0.85 (3,728 paired compounds)",1127.0
+Pairs with |dSI| >= 1.0,156.0
+  of which: other similar pair,86.0
+"  of which: homologue (folded FP identical, size differs)",35.0
+  of which: size/chain differs,27.0
+  of which: stereoisomers,8.0
+Pairs (|dSI|>=1.0) still >= 0.85 with count-based Morgan fingerprint,126.0
+"Median |dSI| (all pairs), category: homologue (folded FP identical, size differs)",0.31
+"Median |dSI| (all pairs), category: other similar pair",0.35
+"Median |dSI| (all pairs), category: size/chain differs",0.39
+"Median |dSI| (all pairs), category: stereoisomers",0.38

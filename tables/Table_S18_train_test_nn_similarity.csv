@@ -1,0 +1,5 @@
+split,n_test,mean_NN_sim,median_NN_sim,pct_NN_ge_0.85,pct_NN_ge_0.70,pct_NN_lt_0.40
+selectivity: scaffold-disjoint,705,0.657,0.667,6.099,42.553,4.965
+selectivity: random,705,0.777,0.78,26.525,75.461,0.142
+activity: scaffold-disjoint,1122,0.694,0.694,11.319,48.307,2.674
+activity: random,1122,0.776,0.78,24.599,76.738,1.693
